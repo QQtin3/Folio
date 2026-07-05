@@ -1,0 +1,57 @@
+.starfield {
+	position: fixed;
+	inset: 0;
+	z-index: -1;
+	overflow: hidden;
+	background: radial-gradient(
+			ellipse at 50% -10%,
+			rgba(122, 162, 255, 0.12),
+			transparent 55%
+		), var(--color-bg);
+	pointer-events: none;
+}
+
+.starfield-nebula {
+	position: absolute;
+	top: -20%;
+	left: 50%;
+	width: 80vw;
+	height: 80vw;
+	max-width: 1000px;
+	max-height: 1000px;
+	transform: translateX(-50%);
+	background: radial-gradient(
+		circle,
+		rgba(157, 139, 255, 0.08),
+		transparent 60%
+	);
+	filter: blur(40px);
+}
+
+.starfield-stars {
+	position: absolute;
+	inset: 0;
+}
+
+.starfield-star {
+	position: absolute;
+	border-radius: 50%;
+	background: #ffffff;
+	opacity: 0.6;
+	animation-name: twinkle;
+	animation-iteration-count: infinite;
+	animation-timing-function: ease-in-out;
+}
+
+@keyframes twinkle {
+	0%,
+	100% {
+		opacity: 0.15;
+		transform: scale(0.8);
+	}
+	50% {
+		opacity: 0.9;
+		transform: scale(1);
+		box-shadow: 0 0 6px rgba(255, 255, 255, 0.7);
+	}
+}
