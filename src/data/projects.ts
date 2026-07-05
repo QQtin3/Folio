@@ -82,7 +82,7 @@ export const projects: Project[] = [
 		category: "Web",
 		tags: ["React", "i18n", "Typescript"],
 		accent: "#ff8fa3",
-		links: [{ label: "Source", url: "https://example.com/" }], // TODO: Editer à terme le lien
+		links: [{ label: "Source", url: "https://github.com/QQtin3/folio" }],
 	},
 	{
 		slug: "todoapp",
