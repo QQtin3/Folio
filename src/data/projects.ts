@@ -69,7 +69,6 @@ export const projects: Project[] = [
 		category: "Experiment",
 		tags: ["PHP", "MySQL", "web-app"],
 		accent: "#ffd479",
-		featured: true,
 		image: "/project-img/schejit/thumbnail.jpg",
 		links: [
 			{ label: "Source", url: "https://github.com/QQtin3/POC-sae301-schejV2" },
@@ -92,6 +91,20 @@ export const projects: Project[] = [
 		tags: ["Android", "Java"],
 		accent: "#7aa2ff",
 		links: [],
+	},
+	{
+		slug: "clamsight",
+		title: "ClamSight",
+		year: 2026,
+		category: "Tooling",
+		featured: true,
+		tags: ["Swift", "SwiftUI", "MacOS"],
+		accent: "#7aa2ff",
+		image: "/project-img/clamsight/thumbnail.jpg",
+		links: [
+			{ label: "Source du projet", url: "https://github.com/QQtin3/ClamSight" },
+			{ label: "ClamAV", url: "https://www.clamav.net" },
+		],
 	},
 ];
 

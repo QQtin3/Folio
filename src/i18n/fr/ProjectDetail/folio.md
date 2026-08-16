@@ -9,7 +9,7 @@ Il faut donc prendre en compte que certaines parties de codes sont rédigées pa
 
 - Pages d'accueil, et pages spécifiques pour les projets, mon parcours, et les moyens de me contacter
 - Internationalisation (I18n), du site avec une version anglaise et française
-- Utilisation de react-markdown pour générer le contenu des pages de projets à partir de fichiers markdown, pour permettre facilement l'édition
+- Utilisation de react markdown pour générer le contenu des pages de projets à partir de fichiers markdown, pour permettre facilement l'édition
 
 ## Stack utilisée
 

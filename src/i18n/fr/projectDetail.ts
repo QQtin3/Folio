@@ -21,4 +21,6 @@ export const projectDetail: Record<string, string> = {
 	"project.folio.summary": "Le site sur lequel vous vous trouvez !",
 	"project.todoapp.summary":
 		"Une application de to-do réalisée pour Android dans le cadre d'un projet d'école.",
+	"project.clamsight.summary":
+		"Une interface graphique pour un logiciel d'anti-virus clamAV pour une utilisation performante et simplifiée."
 };

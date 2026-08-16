@@ -21,4 +21,6 @@ export const projectDetail: Record<string, string> = {
 	"project.folio.summary": "This current website!",
 	"project.todoapp.summary":
 		"School project of a to-do application made for Android.",
+	"project.clamsight.summary":
+		"A graphical interface for an antivirus software (clamAV) for an efficient and easy usage."
 };
