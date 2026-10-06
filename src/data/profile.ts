@@ -49,8 +49,8 @@ export const contactCards: ContactCard[] = [
 	{
 		id: "github",
 		kind: "code",
-		value: "@qqtin",
-		href: "https://github.com/",
+		value: "@QQtin3",
+		href: "https://github.com/QQtin3",
 	},
 	{
 		id: "location",
