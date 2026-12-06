@@ -113,6 +113,7 @@ export const projects: Project[] = [
 		category: "Experiment",
 		tags: ["Lua", "Python", "SuperBLT", "Archipelago"],
 		accent: "#ffd479",
+		image: "/project-img/pd2-heistelago/thumbnail.jpg",
 		links: [
 			{ label: "Source", url: "https://github.com/QQtin3/PD2_Heistelago" },
 			{ label: "Archipelago", url: "https://archipelago.gg" },
