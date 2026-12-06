@@ -22,5 +22,7 @@ export const projectDetail: Record<string, string> = {
 	"project.todoapp.summary":
 		"Une application de to-do réalisée pour Android dans le cadre d'un projet d'école.",
 	"project.clamsight.summary":
-		"Une interface graphique pour un logiciel d'anti-virus clamAV pour une utilisation performante et simplifiée."
+		"Une interface graphique pour un logiciel d'anti-virus clamAV pour une utilisation performante et simplifiée.",
+	"project.pd2-heistelago.summary":
+		"Un mod randomizer Archipelago pour PAYDAY 2 : les braquages et difficultés deviennent des objets à débloquer dans le multiworld.",
 };

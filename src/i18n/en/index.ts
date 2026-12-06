@@ -15,6 +15,7 @@ import schejit from "./ProjectDetail/schejit.md?raw";
 import tnkalendar from "./ProjectDetail/tnkalendar.md?raw";
 import todoapp from "./ProjectDetail/todoapp.md?raw";
 import clamsight from "./ProjectDetail/clamsight.md?raw";
+import pd2Heistelago from "./ProjectDetail/pd2-heistelago.md?raw";
 
 const descriptions: Record<string, string> = {
 	"project.folio-zaxpeaks.description": folioZaxpeaks,
@@ -23,7 +24,8 @@ const descriptions: Record<string, string> = {
 	"project.schejit.description": schejit,
 	"project.folio.description": folio,
 	"project.todoapp.description": todoapp,
-	"project.clamsight.description": clamsight
+	"project.clamsight.description": clamsight,
+	"project.pd2-heistelago.description": pd2Heistelago,
 };
 
 /** Every English string in the app, keyed by its stable translation ID. */

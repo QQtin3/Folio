@@ -22,5 +22,7 @@ export const projectDetail: Record<string, string> = {
 	"project.todoapp.summary":
 		"School project of a to-do application made for Android.",
 	"project.clamsight.summary":
-		"A graphical interface for an antivirus software (clamAV) for an efficient and easy usage."
+		"A graphical interface for an antivirus software (clamAV) for an efficient and easy usage.",
+	"project.pd2-heistelago.summary":
+		"An Archipelago randomizer mod for PAYDAY 2: heists and difficulties become multiworld items to unlock.",
 };

@@ -106,6 +106,18 @@ export const projects: Project[] = [
 			{ label: "ClamAV", url: "https://www.clamav.net" },
 		],
 	},
+	{
+		slug: "pd2-heistelago",
+		title: "Payday2 Mod: Heistelago",
+		year: 2026,
+		category: "Experiment",
+		tags: ["Lua", "Python", "SuperBLT", "Archipelago"],
+		accent: "#ffd479",
+		links: [
+			{ label: "Source", url: "https://github.com/QQtin3/PD2_Heistelago" },
+			{ label: "Archipelago", url: "https://archipelago.gg" },
+		],
+	},
 ];
 
 export const getProjectBySlug = (slug: string): Project | undefined =>
